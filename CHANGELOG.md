@@ -4,6 +4,23 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `dolibarr_product_create` and `dolibarr_product_update` take a unit (code or
+  short label, such as `kg`), a minimum selling price, a default warehouse and
+  a customs code.
+- `dolibarr_product_create` no longer needs a ref: without one, Dolibarr
+  numbers the product with its product numbering rule.
+- `dolibarr_product_update` finds the product by id or ref (`product`);
+  `product_id` still works.
+
+### Fixed
+
+- `dolibarr_product_update` with no field to change is refused instead of
+  sending an empty update.
+
 ## [1.0.1] - 2026-11-27
 
 ### Fixed
